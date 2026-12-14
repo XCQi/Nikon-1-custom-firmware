@@ -1,10 +1,17 @@
-# J5 patched v11.1 Development Notes
+# J5 patched v12 Development Notes
 
 English | [简体中文](DEVELOPMENT.zh-CN.md)
 
-This document records the approach and key addresses used in J5 patched v11.1, including earlier lens/interval features, button assignments, MF magnification controls and menu grouping. Installation is covered in the [J5 guide](../cameras/J5/README.md). Full source, build tools and analysis records are retained separately in the internal handoff.
+This document records the approach and key addresses used in J5 patched v12, including earlier lens/interval features, button assignments, MF magnification controls and menu grouping. Installation is covered in the [J5 guide](../cameras/J5/README.md). Full source, build tools and analysis records are retained separately in the internal handoff.
 
 These addresses apply only to the verified original J5 C1.01 firmware. Other Nikon 1 models require their own analysis and cannot use these addresses directly.
+
+## v12 implementation notes
+
+- The mode dial monitor samples the dial at `0x0CBD88`. The selector keeps the native input and notification path. A temporary selection ends when the physical position changes. The lock and P/S/A/M index share bits 2–4 of the settings byte at `0x80B5C442`. The shooting handler at `0x3C3716` accepts assignment 9 on Wi-Fi and Delete and counts the press event once. The shortcut initializes its temporary state even before the first menu visit.
+- The Bulb/Time setting uses bit 1 of the same byte. In M with Bulb selected, Time holds the effective half-press and full-press signals between presses at `0x1DE430` and `0x1DE6CC`. The stock exposure limit remains. Self-timer retention is handled separately at `0x12BA9C`.
+- FT1 mode selection and availability have independent checks in the main menu, Fn and up-button menu. The last of these includes the AF-area eligibility check at `0x534E54`. No new focusing method was added outside the central area.
+- Sharing duplicate images and losslessly recompressing PNGs recovered 119,893 bytes before new allocations. The largest span was 4,245 bytes. All 1,651 resource entries were compared offline. The image length is unchanged. Localized strings and menu data use part of the reclaimed space.
 
 ## v11: Menu grouping, controls and MF capture
 

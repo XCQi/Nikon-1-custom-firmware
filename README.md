@@ -8,7 +8,7 @@ This project adds features that are not available in Nikon's stock firmware. It 
 
 | Camera | Version | Added features | Guide |
 |---|---|---|---|
-| Nikon 1 J5 | patched v11.1 | Assignable Wi-Fi/Delete buttons, MF magnification controls, language-menu unlock, mechanical-lens support, partial FT1 AF-point unlock, 1-second intervals, and FT1 lens compatibility preview | [J5 guide](cameras/J5/README.md) |
+| Nikon 1 J5 | [patched v12](https://github.com/XCQi/Nikon-1-custom-firmware/releases/tag/j5-patched-v12) | Mode dial lock, P/S/A/M shortcuts, Time exposure, self-timer retention, FT1 AF-C and tracking, mechanical lenses, MF zoom, Auto ISO and 1-second intervals | [J5 guide](cameras/J5/README.md) |
 
 FT1 features have compatibility limits, including a known touch-shutter focus wait. Read the [J5 guide](cameras/J5/README.md) before installing.
 
