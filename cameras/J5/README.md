@@ -15,7 +15,7 @@ For a shortcut, assign **Cycle shooting modes** to Wi-Fi or Delete. Each press o
 ### Time exposure and self-timer
 
 - In M, select Bulb for shutter speed. Under **Setup → Custom → Long exposure mode**, choose **Time**. Fully press and release the shutter to start, then press again to end. The screen stays dark during exposure. There is no elapsed-time display. Choose **Bulb** to return to hold-to-expose operation. The original exposure limit still applies.
-- The self-timer stays selected after a shot. Switch back to single frame when you finish.
+- The self-timer stays selected after each shot. Press the shutter again to start another countdown with the same delay. Switch back to single frame when you finish. This change does not affect self-portrait mode, which activates when you flip the screen up.
 
 ### FT1 autofocus
 
